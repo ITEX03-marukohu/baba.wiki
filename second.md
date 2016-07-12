@@ -2,4 +2,4 @@
 
 [ホメオスタシス](home)
 
-[hogehoge](image/hogehoge.jpg "hogehoge")
+![hogehoge](image/hogehoge.jpg "hogehoge")
