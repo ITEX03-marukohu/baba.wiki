@@ -1,5 +1,4 @@
-[いちごう](home)
-[にごう](second)
-[さんごう](three)
-[よんごう](four)
-次の時間にこでぶに会いに行こう
+[[home]]
+[[second]]
+[[three]]
+[[four]]
